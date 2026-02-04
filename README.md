@@ -87,17 +87,23 @@ Ce projet répond directement aux trois missions principales du stage :
 - Widgets interactifs pour l'exploration (sliders, filtres)
 - Visualisation de données professionnelle
 
+  <img width="1343" height="774" alt="image" src="https://github.com/user-attachments/assets/2846dd63-44f0-4ae5-a901-c29eeb5a7ea4" />
+
+
 ### 3. Liaison des Données Sensorielles et Consommateurs
 - Analyse de corrélation entre attributs et appréciation
 - Modèles de régression pour l'identification des drivers
 - Comparaison de prototypes avec insights actionnables
 - Simulateur what-if pour l'optimisation produit
 
+  <img width="1413" height="762" alt="image" src="https://github.com/user-attachments/assets/55016177-b6d6-411c-82af-819b2f04b9e9" />
+
+
 ## Choix Techniques
 
 | Choix | Justification |
 |-------|---------------|
-| **Streamlit** | Prototypage rapide, faible barrière à l'entrée, mentionné dans l'offre |
+| **Streamlit** | Prototypage rapide, faible barrière à l'entrée|
 | **Pandas** | Standard pour la manipulation de données, familier aux data scientists |
 | **scikit-learn** | Modèles simples et interprétables (Ridge, Random Forest) |
 | **Matplotlib** | Visualisation fiable, pas de dépendances lourdes |
